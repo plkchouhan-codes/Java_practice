@@ -11,7 +11,7 @@ public class Search2DArray_LC74 {
         int h =(n*m)-1;//for last idx
         while(l<=h){
             int mid = l+(h-l)/2;
-            int val = arr[mid/n][mid%n];
+            int val = arr[mid/m][mid%m];// always div nd mod with no. od columns
             if(val==target){
                 return true;
             }
