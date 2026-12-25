@@ -1,4 +1,4 @@
-# Java-programming☕ 
+# Java-practice☕ 
 
 Welcome to **Self_Code**!
 
