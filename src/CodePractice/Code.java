@@ -1,6 +1,4 @@
-package MyOwnCodePractice;
-
-import java.util.Scanner;
+package CodePractice;
 
 public class Code {
     void main(){

@@ -1,3 +1,5 @@
+package tcs2;
+
 import java.io.*;
 import java.util.*;
 public class Zoobin {

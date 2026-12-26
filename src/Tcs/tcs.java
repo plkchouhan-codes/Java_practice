@@ -1,4 +1,4 @@
-package MyOwnCodePractice;
+package Tcs;
 import java.util.*;
 public class tcs {
 
