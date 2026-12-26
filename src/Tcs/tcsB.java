@@ -1,3 +1,5 @@
+package Tcs;
+
 import java.util.Scanner;
 
 public class tcsB {
