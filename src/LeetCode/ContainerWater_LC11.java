@@ -16,7 +16,7 @@ public class ContainerWater_LC11 {
         }
         return ans;
     }
-    //-->For optimal approach with TC-O(nlogn), 2pointer approach
+    //-->For optimal approach with TC-O(n), 2pointer approach
     int mostwaterBetter(int[]arr){
         int n=arr.length;
         int lp=0;
