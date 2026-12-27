@@ -8,7 +8,7 @@ My Java practice: data structures and algorithms, searching and sorting, and cod
 | --- | --- |
 | [LeetCode](src/LeetCode) | LeetCode solutions |
 | [GFG](src/GFG) | GeeksforGeeks problems |
-| [Searching](src/Searching) | Searching practice (work in progress) |
+| [Searching](src/Searching) | Binary search |
 | [Sorting](src/Sorting) | Bubble, insertion, selection, merge and quick sort |
 | [CodePractice](src/CodePractice) | Basic practice programs |
 | [NPTEL](src/NPTEL) | Generics and collections |
