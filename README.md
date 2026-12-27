@@ -8,11 +8,15 @@ My Java practice: data structures and algorithms, searching and sorting, and cod
 | --- | --- |
 | [LeetCode](src/LeetCode) | LeetCode solutions |
 | [GFG](src/GFG) | GeeksforGeeks problems |
-| [Searching](src/Searching) | Binary search |
+| [Searching](src/Searching) | Searching practice (work in progress) |
 | [Sorting](src/Sorting) | Bubble, insertion, selection, merge and quick sort |
 | [CodePractice](src/CodePractice) | Basic practice programs |
 | [NPTEL](src/NPTEL) | Generics and collections |
 | [Tcs](src/Tcs), [tcs2](src/tcs2) | TCS practice problems |
+
+## ▶️ How to Run
+
+Many programs use `void main()` and `IO.println`, so you need **JDK 25 or newer**. Open the project in IntelliJ IDEA and run any file that has a `main` method.
 
 ## 🧩 LeetCode Solutions
 
